@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Sunlight zone",
+      "value": 120,
+      "secondary": 80
+    },
+    {
+      "name": "Twilight zone",
+      "value": 64,
+      "secondary": 600
+    },
+    {
+      "name": "Midnight zone",
+      "value": 38,
+      "secondary": 2500
+    },
+    {
+      "name": "Abyssal zone",
+      "value": 17,
+      "secondary": 4500
+    },
+    {
+      "name": "Coral reef",
+      "value": 210,
+      "secondary": 25
+    },
+    {
+      "name": "Kelp forest",
+      "value": 86,
+      "secondary": 18
+    }
+  ]
+}
